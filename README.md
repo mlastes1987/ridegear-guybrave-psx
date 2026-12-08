@@ -12,9 +12,9 @@ An English fan translation of the Japanese PlayStation release of *Ridegear Guyb
 - **Menus and battle UI** — Surveyed the original menu text and battle graphics to identify which elements need English drafts.
 - **In-game translation** — Test v3 inserts 116 message IDs covering the opening training, the lab return, selected early story and town dialogue, Memory Card prompts, and selected Colosseum text. Later chapters and many interface elements still display Japanese.
 
-## Public test v3
+## English test v3
 
-Headless testing on DuckStation's stable core reached the English lab briefing, Colossus Town, and a live Colosseum match. PCSX-Redux also passed the opening loading transition. The ZIP contains a BPS patch for Track 1 of the original Japanese disc and installation instructions. Start from a fresh boot after applying the patch. [Public test release](https://github.com/mlastes1987/ridegear-guybrave-psx/releases/tag/english-test-v3)
+Headless testing on DuckStation's stable core reached the English lab briefing, Colossus Town, and a live Colosseum match. PCSX-Redux also passed the opening loading transition.
 
 ## Screenshots
 
